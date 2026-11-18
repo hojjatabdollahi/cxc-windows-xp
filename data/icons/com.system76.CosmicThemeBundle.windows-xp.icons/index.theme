@@ -159,63 +159,63 @@ Context=Actions
 Size=128
 MinSize=16
 MaxSize=512
-Type=Scalable
+Type=Fixed
 
 [128x128/apps]
 Context=Applications
 Size=128
 MinSize=16
 MaxSize=512
-Type=Scalable
+Type=Fixed
 
 [128x128/categories]
 Context=Categories
 Size=128
 MinSize=16
 MaxSize=512
-Type=Scalable
+Type=Fixed
 
 [128x128/devices]
 Context=Devices
 Size=128
 MinSize=16
 MaxSize=512
-Type=Scalable
+Type=Fixed
 
 [128x128/emblems]
 Context=Emblems
 Size=128
 MinSize=16
 MaxSize=512
-Type=Scalable
+Type=Fixed
 
 [128x128/mimetypes]
 Context=MimeTypes
 Size=128
 MinSize=16
 MaxSize=512
-Type=Scalable
+Type=Fixed
 
 [128x128/notifications]
 Context=Notifications
 Size=128
 MinSize=16
 MaxSize=512
-Type=Scalable
+Type=Fixed
 
 [128x128/places]
 Context=Places
 Size=128
 MinSize=16
 MaxSize=512
-Type=Scalable
+Type=Fixed
 
 [128x128/status]
 Context=Status
 Size=128
 MinSize=16
 MaxSize=512
-Type=Scalable
+Type=Fixed
 
 
 [scalable/actions]
